@@ -4,7 +4,7 @@ What is a Software Architecture?
 * The software architecture mainly consists of the building blocks / components / modules of the system, and its relation / interaction with one another at a high level.
 
 * The software architecture mainly solves the following requirements
-** Scalability
-** Maintainability
-** Efficiency
-** Adaptability to change
+> * Scalability
+> * Maintainability
+> * Efficiency
+> * Adaptability to change
